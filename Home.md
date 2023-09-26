@@ -1,1 +1,1 @@
-Welcome to the proxyman-workshop wiki!
+Welcome to the notion-workshop wiki!
